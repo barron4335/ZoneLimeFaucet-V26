@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="img/banner.png" alt="ZoneLimeFaucet V26" width="100%">
+</p>
+
 # 🍋 ZoneLimeFaucet V26
 
 > Çoklu Gmail hesabıyla **LimeFaucet** üzerinde otomatik görev yapıp puan toplayan, kazanılan puanları **her Gmail'e ait FaucetPay.io hesabına** aktaran ve tüm süreci **uzaktan yönetilen bir panelden** takip etmeyi sağlayan otomasyon sistemi.
