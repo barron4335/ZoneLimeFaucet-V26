@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="limeOuter2">
+      <stop offset="0" stop-color="#bef264"/>
+      <stop offset="1" stop-color="#4d7c0f"/>
+    </radialGradient>
+    <radialGradient id="limeInner2">
+      <stop offset="0" stop-color="#ecfccb"/>
+      <stop offset="1" stop-color="#a3e635"/>
+    </radialGradient>
+    <linearGradient id="titleGrad2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a3e635"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="dropGrad2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow2">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="url(#bg2)"/>
+  <circle cx="256" cy="290" r="180" fill="#a3e635" opacity="0.12" filter="url(#softGlow2)"/>
+
+  <g transform="translate(256, 0)">
+
+    <g transform="translate(0, 110)">
+      <rect x="-32" y="70" width="64" height="13" rx="4" fill="#475569"/>
+      <rect x="-10" y="12" width="20" height="63" fill="#64748b"/>
+      <path d="M -10 12 Q -10 -12 12 -12 L 70 -12 Q 86 -12 86 6 L 86 25"
+            fill="none" stroke="#94a3b8" stroke-width="18" stroke-linecap="round"/>
+      <path d="M -10 12 Q -10 -12 12 -12 L 70 -12 Q 86 -12 86 6 L 86 25"
+            fill="none" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+      <circle cy="38" r="10" fill="#facc15" stroke="#a16207" stroke-width="2.5"/>
+      <line x1="-5" y1="38" x2="5" y2="38" stroke="#a16207" stroke-width="2.5"/>
+    </g>
+
+    <g filter="url(#glow2)">
+      <path d="M 86 143 Q 70 160 86 178 Q 102 160 86 143 Z" fill="url(#dropGrad2)"/>
+      <ellipse cx="81" cy="160" rx="3" ry="5" fill="#ffffff" opacity="0.7"/>
+    </g>
+    <path d="M 86 195 Q 74 208 86 220 Q 98 208 86 195 Z" fill="url(#dropGrad2)" opacity="0.55"/>
+    <path d="M 86 240 Q 76 251 86 260 Q 96 251 86 240 Z" fill="url(#dropGrad2)" opacity="0.3"/>
+
+    <g transform="translate(0, 355)">
+      <circle r="125" fill="url(#limeOuter2)" stroke="#365314" stroke-width="4"/>
+      <circle r="108" fill="url(#limeInner2)"/>
+      <g stroke="#65a30d" stroke-width="3.5" opacity="0.8">
+        <line x1="0" y1="-108" x2="0" y2="108"/>
+        <line x1="-108" y1="0" x2="108" y2="0"/>
+        <line x1="-76" y1="-76" x2="76" y2="76"/>
+        <line x1="-76" y1="76" x2="76" y2="-76"/>
+      </g>
+      <circle r="20" fill="#ecfccb"/>
+      <circle r="7" fill="#84cc16"/>
+      <ellipse cx="-42" cy="-48" rx="46" ry="24" fill="#ffffff" opacity="0.28" transform="rotate(-30)"/>
+    </g>
+  </g>
+
+  <text x="256" y="500"
+        font-family="'Segoe UI', Arial, sans-serif"
+        font-size="32" font-weight="800"
+        fill="url(#titleGrad2)"
+        text-anchor="middle"
+        letter-spacing="1">ZoneLimeFaucet</text>
+</svg>
